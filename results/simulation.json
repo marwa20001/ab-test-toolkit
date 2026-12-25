@@ -1,0 +1,29 @@
+{
+  "settings": {
+    "baseline": 0.1,
+    "lift_abs": 0.01,
+    "n_max_per_group": 20000,
+    "sims": 2000,
+    "looks_every": 1000
+  },
+  "null_true_false_positive_rate": {
+    "fixed_horizon": 0.0455,
+    "naive_peeking": 0.256,
+    "msprt": 0.014,
+    "msprt_mean_stop_n": 8928.57142857143,
+    "looks": 20
+  },
+  "effect_true_detection_rate": {
+    "fixed_horizon": 0.9015,
+    "naive_peeking": 0.946,
+    "msprt": 0.659,
+    "msprt_mean_stop_n": 11578.148710166919,
+    "looks": 20
+  },
+  "sample_size_check": {
+    "n_per_group": 14751,
+    "planned_power": 0.8,
+    "formula_power": 0.8000795225282658,
+    "simulated_power": 0.7955
+  }
+}
